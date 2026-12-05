@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tahlequahwaterdamagepros.com/sitemap.xml
